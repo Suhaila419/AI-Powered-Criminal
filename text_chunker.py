@@ -25,8 +25,10 @@ class TextChunker:
             
             # If this is not the last chunk, try to break at a sentence or word boundary
             if end < len(text):
-                # Look for sentence boundaries (., !, ?, or Arabic equivalents)
-                sentence_breaks = ['.', '!', '?', '。', '،', '؛']
+                # Look for sentence boundaries
+                # Arabic: . (U+002E), ؟ (U+061F), ؛ (U+061B), ، (U+060C)
+                # English: . ! ?
+                sentence_breaks = ['.', '!', '?', '؟', '؛', '،']
                 last_break = -1
                 
                 # Search backward from end position, but not beyond the overlap region

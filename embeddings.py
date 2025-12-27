@@ -162,8 +162,10 @@ class ChromaVectorStore:
                     metadata=results['metadatas'][0][i] if results['metadatas'] else {}
                 )
                 distance = results['distances'][0][i] if results['distances'] else 0
-                # Convert L2 distance to similarity score
-                # Using inverse of (1 + distance) to map to [0,1] range
+                # Convert distance to similarity score
+                # ChromaDB typically uses L2 (Euclidean) distance by default
+                # Transform to similarity in [0,1] range where 1 is most similar
+                # Using 1/(1+d) ensures: d=0 -> similarity=1, larger d -> smaller similarity
                 similarity = 1.0 / (1.0 + distance)
                 search_results.append((doc, similarity))
         
