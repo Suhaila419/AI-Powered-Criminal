@@ -162,8 +162,9 @@ class ChromaVectorStore:
                     metadata=results['metadatas'][0][i] if results['metadatas'] else {}
                 )
                 distance = results['distances'][0][i] if results['distances'] else 0
-                # Convert distance to similarity score (1 - distance for L2)
-                similarity = 1 / (1 + distance)
+                # Convert L2 distance to similarity score
+                # Using inverse of (1 + distance) to map to [0,1] range
+                similarity = 1.0 / (1.0 + distance)
                 search_results.append((doc, similarity))
         
         return search_results

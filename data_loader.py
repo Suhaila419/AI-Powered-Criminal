@@ -5,8 +5,14 @@ import os
 import json
 from typing import List, Dict
 from pathlib import Path
-import PyPDF2
-import pdfplumber
+try:
+    import PyPDF2
+except ImportError:
+    PyPDF2 = None
+try:
+    import pdfplumber
+except ImportError:
+    pdfplumber = None
 
 
 class Document:
@@ -79,21 +85,32 @@ class DataLoader:
     def load_pdf_file(self, file_path: str) -> List[Document]:
         """Load PDF files"""
         documents = []
-        try:
-            with pdfplumber.open(file_path) as pdf:
-                for page_num, page in enumerate(pdf.pages):
-                    text = page.extract_text()
-                    if text and text.strip():
-                        documents.append(Document(
-                            content=text,
-                            metadata={
-                                "source": file_path,
-                                "page": page_num + 1
-                            }
-                        ))
-        except Exception as e:
-            print(f"Error loading PDF file {file_path}: {e}")
-            # Fallback to PyPDF2 if pdfplumber fails
+        
+        if pdfplumber is None and PyPDF2 is None:
+            print(f"Warning: PDF libraries not installed. Skipping {file_path}")
+            print("Install with: pip install pypdf2 pdfplumber")
+            return documents
+        
+        # Try pdfplumber first
+        if pdfplumber is not None:
+            try:
+                with pdfplumber.open(file_path) as pdf:
+                    for page_num, page in enumerate(pdf.pages):
+                        text = page.extract_text()
+                        if text and text.strip():
+                            documents.append(Document(
+                                content=text,
+                                metadata={
+                                    "source": file_path,
+                                    "page": page_num + 1
+                                }
+                            ))
+                return documents
+            except Exception as e:
+                print(f"Error loading PDF with pdfplumber {file_path}: {e}")
+        
+        # Fallback to PyPDF2
+        if PyPDF2 is not None:
             try:
                 with open(file_path, 'rb') as f:
                     pdf_reader = PyPDF2.PdfReader(f)
@@ -107,9 +124,9 @@ class DataLoader:
                                     "page": page_num + 1
                                 }
                             ))
-            except Exception as e2:
-                print(f"Error loading PDF with PyPDF2 {file_path}: {e2}")
-                
+            except Exception as e:
+                print(f"Error loading PDF with PyPDF2 {file_path}: {e}")
+        
         return documents
     
     def load_all_documents(self) -> List[Document]:

@@ -29,15 +29,17 @@ class TextChunker:
                 sentence_breaks = ['.', '!', '?', '。', '،', '؛']
                 last_break = -1
                 
-                for i in range(end, start + self.chunk_overlap, -1):
-                    if i < len(text) and text[i] in sentence_breaks:
+                # Search backward from end position, but not beyond the overlap region
+                search_start = max(start, end - self.chunk_overlap)
+                for i in range(end - 1, search_start, -1):
+                    if text[i] in sentence_breaks:
                         last_break = i + 1
                         break
                 
                 # If no sentence break found, look for space
                 if last_break == -1:
-                    for i in range(end, start + self.chunk_overlap, -1):
-                        if i < len(text) and text[i].isspace():
+                    for i in range(end - 1, search_start, -1):
+                        if text[i].isspace():
                             last_break = i
                             break
                 
