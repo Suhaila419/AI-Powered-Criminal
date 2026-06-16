@@ -1,0 +1,5366 @@
+{
+  "baseline_cold": {
+    "rows": [
+      {
+        "id": "q001",
+        "latency_s": 2.0964617000427097,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q002",
+        "latency_s": 0.13129639998078346,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q003",
+        "latency_s": 0.14932760002557188,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q004",
+        "latency_s": 0.134485499933362,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q005",
+        "latency_s": 0.13380420010071248,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q006",
+        "latency_s": 0.1337203000439331,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.16666666666666666,
+        "ndcg@k": 0.3562071871080222
+      },
+      {
+        "id": "q007",
+        "latency_s": 0.12256399996113032,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.08333333333333333,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q008",
+        "latency_s": 0.14695100008975714,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q009",
+        "latency_s": 0.11610749992541969,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q010",
+        "latency_s": 0.13504409999586642,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q011",
+        "latency_s": 0.12900079996325076,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q012",
+        "latency_s": 0.10965910006780177,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q013",
+        "latency_s": 0.10226840001996607,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q014",
+        "latency_s": 0.12579840002581477,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q015",
+        "latency_s": 0.11695000005420297,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q016",
+        "latency_s": 0.1190253000240773,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q017",
+        "latency_s": 0.14208989997860044,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q018",
+        "latency_s": 0.13919850008096546,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q019",
+        "latency_s": 0.1549654999980703,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q020",
+        "latency_s": 0.15198069997131824,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q021",
+        "latency_s": 0.14804839994758368,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.2890648263178879
+      },
+      {
+        "id": "q022",
+        "latency_s": 0.13615249993745238,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q023",
+        "latency_s": 0.14898649998940527,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.9306765580733931
+      },
+      {
+        "id": "q024",
+        "latency_s": 0.11193670006468892,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q025",
+        "latency_s": 0.13438180007506162,
+        "recall@k": 1.0,
+        "precision@k": 0.5,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q026",
+        "latency_s": 0.1163115999661386,
+        "recall@k": 1.0,
+        "precision@k": 0.3333333333333333,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q027",
+        "latency_s": 0.11113059998024255,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q028",
+        "latency_s": 0.10536530008539557,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q029",
+        "latency_s": 0.15501739992760122,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q030",
+        "latency_s": 0.1425878000445664,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.5
+      },
+      {
+        "id": "q031",
+        "latency_s": 0.1325817999895662,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q032",
+        "latency_s": 0.15501569991465658,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q033",
+        "latency_s": 0.132342700031586,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q034",
+        "latency_s": 0.1208462999202311,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q035",
+        "latency_s": 0.13241800002288073,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q036",
+        "latency_s": 0.1510806999867782,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q037",
+        "latency_s": 0.12048339995089918,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q038",
+        "latency_s": 0.13438379997387528,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q039",
+        "latency_s": 0.11193849996197969,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q040",
+        "latency_s": 0.12676999997347593,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q041",
+        "latency_s": 0.13017289992421865,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q042",
+        "latency_s": 0.1309413000708446,
+        "recall@k": 1.0,
+        "precision@k": 0.16666666666666666,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q043",
+        "latency_s": 0.14710000006016344,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q044",
+        "latency_s": 0.15618159994482994,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1,
+        "ndcg@k": 0.2890648263178879
+      },
+      {
+        "id": "q045",
+        "latency_s": 0.1892303000204265,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q046",
+        "latency_s": 0.14214930008165538,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q047",
+        "latency_s": 0.11098750005476177,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.5
+      },
+      {
+        "id": "q048",
+        "latency_s": 0.13170070003252476,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q049",
+        "latency_s": 0.12811040005180985,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q050",
+        "latency_s": 0.11136009998153895,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q051",
+        "latency_s": 0.11497940006665885,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q052",
+        "latency_s": 0.18317500001285225,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q053",
+        "latency_s": 0.13287199998740107,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q054",
+        "latency_s": 0.16793780005536973,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q055",
+        "latency_s": 0.16917210002429783,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q056",
+        "latency_s": 0.1495852000080049,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q057",
+        "latency_s": 0.10176180000416934,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q058",
+        "latency_s": 0.16089570010080934,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q059",
+        "latency_s": 0.14458059996832162,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q060",
+        "latency_s": 0.1028165000025183,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q061",
+        "latency_s": 0.15452590002678335,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q062",
+        "latency_s": 0.13058980007190257,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q063",
+        "latency_s": 0.14067450002767146,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q064",
+        "latency_s": 0.1833172000478953,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q065",
+        "latency_s": 0.1458701000083238,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q066",
+        "latency_s": 0.09785989997908473,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8010299956639813
+      },
+      {
+        "id": "q067",
+        "latency_s": 0.1338180999737233,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q068",
+        "latency_s": 0.13450020004529506,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q069",
+        "latency_s": 0.14645979995839298,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q070",
+        "latency_s": 0.12781370000448078,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q071",
+        "latency_s": 0.18177240004297346,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q072",
+        "latency_s": 0.15397360001225024,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q073",
+        "latency_s": 0.1401338999858126,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q074",
+        "latency_s": 0.10769740003161132,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q075",
+        "latency_s": 0.1159526000265032,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q076",
+        "latency_s": 0.13333540002349764,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q077",
+        "latency_s": 0.14427450008224696,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q078",
+        "latency_s": 0.11898379994090647,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q079",
+        "latency_s": 0.1157241000328213,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q080",
+        "latency_s": 0.1348289999878034,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.7890648263178879
+      },
+      {
+        "id": "q081",
+        "latency_s": 0.13981449999846518,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q082",
+        "latency_s": 0.10621270001865923,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q083",
+        "latency_s": 0.11548899998888373,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q084",
+        "latency_s": 0.14660340000409633,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q085",
+        "latency_s": 0.1325090000173077,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q086",
+        "latency_s": 0.122213099966757,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q087",
+        "latency_s": 0.1394142999779433,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q088",
+        "latency_s": 0.172103299992159,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q089",
+        "latency_s": 0.11854119994677603,
+        "recall@k": 1.0,
+        "precision@k": 0.6,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 2.6924434439490135
+      },
+      {
+        "id": "q090",
+        "latency_s": 0.10972299997229129,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q091",
+        "latency_s": 0.11032789992168546,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q092",
+        "latency_s": 0.1391113999998197,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q093",
+        "latency_s": 0.13907269993796945,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q094",
+        "latency_s": 0.11510000005364418,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q095",
+        "latency_s": 0.15600610000547022,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q096",
+        "latency_s": 0.12873839994426817,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q097",
+        "latency_s": 0.1772000000346452,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.2,
+        "ndcg@k": 0.38685280723454163
+      },
+      {
+        "id": "q098",
+        "latency_s": 0.1338036999804899,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q099",
+        "latency_s": 0.12056299997493625,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q100",
+        "latency_s": 0.12590670003555715,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.16666666666666666,
+        "ndcg@k": 0.3562071871080222
+      },
+      {
+        "id": "q101",
+        "latency_s": 0.12267010007053614,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q102",
+        "latency_s": 0.13979639997705817,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q103",
+        "latency_s": 0.14030610001645982,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q104",
+        "latency_s": 0.1634042999939993,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q105",
+        "latency_s": 0.12650000001303852,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q106",
+        "latency_s": 0.13509350002277642,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q107",
+        "latency_s": 0.13074839999899268,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0625,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q108",
+        "latency_s": 0.1195070999674499,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q109",
+        "latency_s": 0.1624125000089407,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q110",
+        "latency_s": 0.14645959995687008,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q111",
+        "latency_s": 0.1677293999819085,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q112",
+        "latency_s": 0.12283439992461354,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q113",
+        "latency_s": 0.1474746000021696,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q114",
+        "latency_s": 0.1403485001064837,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q115",
+        "latency_s": 0.17185310006607324,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q116",
+        "latency_s": 0.1284443000331521,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8333333333333333
+      },
+      {
+        "id": "q117",
+        "latency_s": 0.11648570001125336,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q118",
+        "latency_s": 0.12807910004630685,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q119",
+        "latency_s": 0.13242269994225353,
+        "recall@k": 0.5,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 0.6131471927654584
+      },
+      {
+        "id": "q120",
+        "latency_s": 0.13055520004127175,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      }
+    ],
+    "agg": {
+      "mean_latency_ms": 151.56560750619974,
+      "p95_latency_ms": 172.3581349942833,
+      "recall@k": 0.9541666666666667,
+      "precision@k": 0.11435185185185186,
+      "hit_rate@k": 0.9583333333333334,
+      "mrr": 0.7915226093351093,
+      "ndcg@k": 0.8796085873363221
+    }
+  },
+  "hybrid_cold_first_pass": {
+    "rows": [
+      {
+        "id": "q001",
+        "latency_s": 0.13763529993593693,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q002",
+        "latency_s": 0.1570320000173524,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q003",
+        "latency_s": 0.11739080003462732,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q004",
+        "latency_s": 0.14007909991778433,
+        "recall@k": 1.0,
+        "precision@k": 0.25,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q005",
+        "latency_s": 0.1419268000172451,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q006",
+        "latency_s": 0.12672219995874912,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.034482758620689655,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q007",
+        "latency_s": 0.1079030999680981,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.034482758620689655,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q008",
+        "latency_s": 0.13027049996890128,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q009",
+        "latency_s": 0.13392160006333143,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.05263157894736842,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q010",
+        "latency_s": 0.17574269999749959,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q011",
+        "latency_s": 0.18438150000292808,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q012",
+        "latency_s": 0.10027940000873059,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q013",
+        "latency_s": 0.10689519997686148,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q014",
+        "latency_s": 0.16372980002779514,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q015",
+        "latency_s": 0.13011499994900078,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q016",
+        "latency_s": 0.14665360003709793,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.041666666666666664,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q017",
+        "latency_s": 0.1258378999773413,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q018",
+        "latency_s": 0.1013126999605447,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q019",
+        "latency_s": 0.17292240005917847,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q020",
+        "latency_s": 0.12845169997308403,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q021",
+        "latency_s": 0.18939929991029203,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q022",
+        "latency_s": 0.17464630003087223,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.08333333333333333,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q023",
+        "latency_s": 0.11902970005758107,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.058823529411764705,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q024",
+        "latency_s": 0.10577429994009435,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q025",
+        "latency_s": 0.10246860003098845,
+        "recall@k": 1.0,
+        "precision@k": 0.5,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q026",
+        "latency_s": 0.10798450000584126,
+        "recall@k": 1.0,
+        "precision@k": 0.3333333333333333,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q027",
+        "latency_s": 0.10326300002634525,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q028",
+        "latency_s": 0.14311679999809712,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q029",
+        "latency_s": 0.11054679995868355,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q030",
+        "latency_s": 0.13518520002253354,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q031",
+        "latency_s": 0.11771080002654344,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q032",
+        "latency_s": 0.17947960004676133,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q033",
+        "latency_s": 0.12219589995220304,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q034",
+        "latency_s": 0.13862470001913607,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q035",
+        "latency_s": 0.13838749995920807,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q036",
+        "latency_s": 0.10437950002960861,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q037",
+        "latency_s": 0.11081709992140532,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q038",
+        "latency_s": 0.1339424999896437,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q039",
+        "latency_s": 0.18967130000237375,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q040",
+        "latency_s": 0.19201540003996342,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1111111111111111,
+        "ndcg@k": 0.3010299956639812
+      },
+      {
+        "id": "q041",
+        "latency_s": 0.20647610002197325,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q042",
+        "latency_s": 0.19531989993993193,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q043",
+        "latency_s": 0.14592899999115616,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q044",
+        "latency_s": 0.1628962999675423,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q045",
+        "latency_s": 0.13308199995663017,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q046",
+        "latency_s": 0.14232490002177656,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q047",
+        "latency_s": 0.16234260005876422,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.5
+      },
+      {
+        "id": "q048",
+        "latency_s": 0.1817247000290081,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q049",
+        "latency_s": 0.11738389998208731,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q050",
+        "latency_s": 0.13288229994941503,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.03571428571428571,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q051",
+        "latency_s": 0.1432855000020936,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q052",
+        "latency_s": 0.1546747999964282,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q053",
+        "latency_s": 0.12828250008169562,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q054",
+        "latency_s": 0.19818429998122156,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q055",
+        "latency_s": 0.22554589994251728,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q056",
+        "latency_s": 0.19740710000041872,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q057",
+        "latency_s": 0.15633549995254725,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q058",
+        "latency_s": 0.18059930007439107,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q059",
+        "latency_s": 0.16640109999570996,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q060",
+        "latency_s": 0.17768550000619143,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q061",
+        "latency_s": 0.21099269995465875,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.037037037037037035,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q062",
+        "latency_s": 0.1223911999259144,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q063",
+        "latency_s": 0.10350249998737127,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q064",
+        "latency_s": 0.13700490002520382,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.05,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q065",
+        "latency_s": 0.12465940008405596,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q066",
+        "latency_s": 0.12895599997136742,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8010299956639813
+      },
+      {
+        "id": "q067",
+        "latency_s": 0.1774311000481248,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q068",
+        "latency_s": 0.20109180000144988,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q069",
+        "latency_s": 0.19954030006192625,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.2,
+        "ndcg@k": 0.38685280723454163
+      },
+      {
+        "id": "q070",
+        "latency_s": 0.19437270006164908,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q071",
+        "latency_s": 0.21012770000379533,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q072",
+        "latency_s": 0.16347590007353574,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q073",
+        "latency_s": 0.16089860000647604,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q074",
+        "latency_s": 0.10370149998925626,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q075",
+        "latency_s": 0.11723380000330508,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q076",
+        "latency_s": 0.13177530001848936,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q077",
+        "latency_s": 0.11085459997411817,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q078",
+        "latency_s": 0.13649369997438043,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q079",
+        "latency_s": 0.1107444999506697,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q080",
+        "latency_s": 0.13180010009091347,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.7890648263178879
+      },
+      {
+        "id": "q081",
+        "latency_s": 0.11588279996067286,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1,
+        "ndcg@k": 0.2890648263178879
+      },
+      {
+        "id": "q082",
+        "latency_s": 0.11271120002493262,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q083",
+        "latency_s": 0.12949490000028163,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q084",
+        "latency_s": 0.17043870000634342,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q085",
+        "latency_s": 0.12135650007985532,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q086",
+        "latency_s": 0.1109711000462994,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q087",
+        "latency_s": 0.09655549994204193,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.2,
+        "ndcg@k": 0.38685280723454163
+      },
+      {
+        "id": "q088",
+        "latency_s": 0.18792799999937415,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q089",
+        "latency_s": 0.1725649000145495,
+        "recall@k": 1.0,
+        "precision@k": 0.6,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 2.6924434439490135
+      },
+      {
+        "id": "q090",
+        "latency_s": 0.1330547999823466,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q091",
+        "latency_s": 0.13855999999213964,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q092",
+        "latency_s": 0.16197739995550364,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q093",
+        "latency_s": 0.12001439998857677,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q094",
+        "latency_s": 0.12363219994585961,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q095",
+        "latency_s": 0.1568521000444889,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q096",
+        "latency_s": 0.12164289993233979,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1111111111111111,
+        "ndcg@k": 0.3010299956639812
+      },
+      {
+        "id": "q097",
+        "latency_s": 0.13126769999507815,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q098",
+        "latency_s": 0.14906710002105683,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q099",
+        "latency_s": 0.13199280004482716,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q100",
+        "latency_s": 0.11446589999832213,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q101",
+        "latency_s": 0.11652910010889173,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q102",
+        "latency_s": 0.16595489997416735,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q103",
+        "latency_s": 0.11268510005902499,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q104",
+        "latency_s": 0.10937279998324811,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.125,
+        "ndcg@k": 0.31546487678572877
+      },
+      {
+        "id": "q105",
+        "latency_s": 0.12668530002702028,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q106",
+        "latency_s": 0.1290504999924451,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.05,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q107",
+        "latency_s": 0.17786769999656826,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0625,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q108",
+        "latency_s": 0.15349980001337826,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q109",
+        "latency_s": 0.16460699995514005,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q110",
+        "latency_s": 0.12005569995380938,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q111",
+        "latency_s": 0.15455880004446954,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q112",
+        "latency_s": 0.17382170003838837,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q113",
+        "latency_s": 0.17335489997640252,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q114",
+        "latency_s": 0.11192180006764829,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q115",
+        "latency_s": 0.1455074999248609,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q116",
+        "latency_s": 0.11529099999461323,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8333333333333333
+      },
+      {
+        "id": "q117",
+        "latency_s": 0.15494749997742474,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q118",
+        "latency_s": 0.12809889996424317,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q119",
+        "latency_s": 0.13759970001410693,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q120",
+        "latency_s": 0.1322223999304697,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      }
+    ],
+    "agg": {
+      "mean_latency_ms": 143.64763833291363,
+      "p95_latency_ms": 198.2520999852568,
+      "recall@k": 0.4,
+      "precision@k": 0.0549537037037037,
+      "hit_rate@k": 0.4,
+      "mrr": 0.293224403913403,
+      "ndcg@k": 0.34339468027204334
+    }
+  },
+  "hybrid_warm": {
+    "rows": [
+      {
+        "id": "q079",
+        "latency_s": 0.11287769989576191,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q025",
+        "latency_s": 0.09484429995063692,
+        "recall@k": 1.0,
+        "precision@k": 0.5,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q037",
+        "latency_s": 0.10970460006501526,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q076",
+        "latency_s": 0.1181990000186488,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q040",
+        "latency_s": 0.13738890003878623,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1111111111111111,
+        "ndcg@k": 0.3010299956639812
+      },
+      {
+        "id": "q078",
+        "latency_s": 0.1264457000652328,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q045",
+        "latency_s": 0.13624919997528195,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q030",
+        "latency_s": 0.19091469992417842,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q028",
+        "latency_s": 0.15393220004625618,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q022",
+        "latency_s": 0.1767818999942392,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.08333333333333333,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q103",
+        "latency_s": 0.12481220008339733,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q067",
+        "latency_s": 0.11196609993930906,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q048",
+        "latency_s": 0.16790000000037253,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q112",
+        "latency_s": 0.14758450002409518,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q086",
+        "latency_s": 0.11538770003244281,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q014",
+        "latency_s": 0.15548519999720156,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q065",
+        "latency_s": 0.14853090001270175,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q082",
+        "latency_s": 0.15740900009404868,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q006",
+        "latency_s": 0.11851930001284927,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.034482758620689655,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q027",
+        "latency_s": 0.11334120004903525,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q001",
+        "latency_s": 0.17100059997756034,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q023",
+        "latency_s": 0.12835739995352924,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.058823529411764705,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q032",
+        "latency_s": 0.21796160005033016,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q021",
+        "latency_s": 0.19376379996538162,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q114",
+        "latency_s": 0.13208180002402514,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q111",
+        "latency_s": 0.17934999999124557,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q036",
+        "latency_s": 0.14542710001114756,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q031",
+        "latency_s": 0.1918755000224337,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q003",
+        "latency_s": 0.16461570002138615,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q108",
+        "latency_s": 0.13788549997843802,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q103",
+        "latency_s": 0.19086169998627156,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q043",
+        "latency_s": 0.16879680007696152,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q004",
+        "latency_s": 0.17414469993673265,
+        "recall@k": 1.0,
+        "precision@k": 0.25,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q016",
+        "latency_s": 0.17612660001032054,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.041666666666666664,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q100",
+        "latency_s": 0.18570650008041412,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q046",
+        "latency_s": 0.17487830005120486,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q008",
+        "latency_s": 0.21359659999143332,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q074",
+        "latency_s": 0.17384499998297542,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q105",
+        "latency_s": 0.14996860001701862,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q116",
+        "latency_s": 0.17871529993135482,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8333333333333333
+      },
+      {
+        "id": "q061",
+        "latency_s": 0.17845020000822842,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.037037037037037035,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q030",
+        "latency_s": 0.20019310002680868,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q101",
+        "latency_s": 0.18830629996955395,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q020",
+        "latency_s": 0.1830567999277264,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q011",
+        "latency_s": 0.15853899996727705,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q024",
+        "latency_s": 0.14451320003718138,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q010",
+        "latency_s": 0.11816089996136725,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q013",
+        "latency_s": 0.17508800001814961,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q039",
+        "latency_s": 0.17892910004593432,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q012",
+        "latency_s": 0.15623890003189445,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q053",
+        "latency_s": 0.10370430001057684,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q087",
+        "latency_s": 0.12813790002837777,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.2,
+        "ndcg@k": 0.38685280723454163
+      },
+      {
+        "id": "q115",
+        "latency_s": 0.15120439999736845,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q046",
+        "latency_s": 0.1529506000224501,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q058",
+        "latency_s": 0.15342410001903772,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q090",
+        "latency_s": 0.1750723000150174,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q080",
+        "latency_s": 0.17487869993783534,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.7890648263178879
+      },
+      {
+        "id": "q105",
+        "latency_s": 0.16396889998577535,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q017",
+        "latency_s": 0.1429738000733778,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q055",
+        "latency_s": 0.19239219999872148,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q087",
+        "latency_s": 0.1080051000462845,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.2,
+        "ndcg@k": 0.38685280723454163
+      },
+      {
+        "id": "q044",
+        "latency_s": 0.14241699990816414,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q062",
+        "latency_s": 0.1541672000894323,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q001",
+        "latency_s": 0.13339780003298074,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q109",
+        "latency_s": 0.16146289999596775,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q085",
+        "latency_s": 0.14763100002892315,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q056",
+        "latency_s": 0.11752560001332313,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q038",
+        "latency_s": 0.14343139994889498,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q111",
+        "latency_s": 0.1097223999677226,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q005",
+        "latency_s": 0.13308980001602322,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q015",
+        "latency_s": 0.11054100003093481,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q102",
+        "latency_s": 0.14249620004557073,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q088",
+        "latency_s": 0.1598229999653995,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q002",
+        "latency_s": 0.14309089991729707,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q071",
+        "latency_s": 0.18227470002602786,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q033",
+        "latency_s": 0.12444479996338487,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q049",
+        "latency_s": 0.10421050002332777,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q090",
+        "latency_s": 0.13641460007056594,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q110",
+        "latency_s": 0.13486250001005828,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q049",
+        "latency_s": 0.13282890000846237,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q013",
+        "latency_s": 0.1404516000766307,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q082",
+        "latency_s": 0.10437119996640831,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q077",
+        "latency_s": 0.10765499994158745,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q070",
+        "latency_s": 0.14114369999151677,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q108",
+        "latency_s": 0.13247009995393455,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q081",
+        "latency_s": 0.12716699996963143,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1,
+        "ndcg@k": 0.2890648263178879
+      },
+      {
+        "id": "q020",
+        "latency_s": 0.15911790006794035,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q117",
+        "latency_s": 0.13682709995191544,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q007",
+        "latency_s": 0.14306519995443523,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.034482758620689655,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q058",
+        "latency_s": 0.1254723999882117,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q112",
+        "latency_s": 0.1275988999987021,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q066",
+        "latency_s": 0.12434920005034655,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8010299956639813
+      },
+      {
+        "id": "q029",
+        "latency_s": 0.15479280008003116,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q029",
+        "latency_s": 0.13340409996453673,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q047",
+        "latency_s": 0.14178850001189858,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.5
+      },
+      {
+        "id": "q004",
+        "latency_s": 0.20595289999619126,
+        "recall@k": 1.0,
+        "precision@k": 0.25,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q099",
+        "latency_s": 0.1357801000121981,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q055",
+        "latency_s": 0.12138700007926673,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q054",
+        "latency_s": 0.16838549997191876,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q036",
+        "latency_s": 0.1283189000096172,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q107",
+        "latency_s": 0.15903800004161894,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0625,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q107",
+        "latency_s": 0.1787174999481067,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0625,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q026",
+        "latency_s": 0.15633689996320754,
+        "recall@k": 1.0,
+        "precision@k": 0.3333333333333333,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q096",
+        "latency_s": 0.13282419997267425,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1111111111111111,
+        "ndcg@k": 0.3010299956639812
+      },
+      {
+        "id": "q101",
+        "latency_s": 0.16145799995865673,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q106",
+        "latency_s": 0.11746899993158877,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.05,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q034",
+        "latency_s": 0.11334629997145385,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q120",
+        "latency_s": 0.127341500017792,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q018",
+        "latency_s": 0.13539760001003742,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q083",
+        "latency_s": 0.13594369997736067,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q051",
+        "latency_s": 0.15343980002216995,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q064",
+        "latency_s": 0.12880910001695156,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.05,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q014",
+        "latency_s": 0.12127999996300787,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q120",
+        "latency_s": 0.13294519996270537,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q095",
+        "latency_s": 0.12774850009009242,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q092",
+        "latency_s": 0.11999489995650947,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q113",
+        "latency_s": 0.16565410001203418,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q073",
+        "latency_s": 0.16373240004759282,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q072",
+        "latency_s": 0.1058881999924779,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q028",
+        "latency_s": 0.13928589993156493,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q009",
+        "latency_s": 0.14767939993180335,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.05263157894736842,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q035",
+        "latency_s": 0.17633370007388294,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q052",
+        "latency_s": 0.12397509999573231,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q041",
+        "latency_s": 0.13213879999238998,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q104",
+        "latency_s": 0.16174710006453097,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.125,
+        "ndcg@k": 0.31546487678572877
+      },
+      {
+        "id": "q005",
+        "latency_s": 0.1288034999743104,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q106",
+        "latency_s": 0.11102609999943525,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.05,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q114",
+        "latency_s": 0.10122999991290271,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q015",
+        "latency_s": 0.13630549993831664,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q084",
+        "latency_s": 0.19346500001847744,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q057",
+        "latency_s": 0.12796379998326302,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q070",
+        "latency_s": 0.17577550001442432,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q092",
+        "latency_s": 0.1869957000017166,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q119",
+        "latency_s": 0.1277803999837488,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q078",
+        "latency_s": 0.11443399998825043,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q063",
+        "latency_s": 0.13489969994407147,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q044",
+        "latency_s": 0.1155803999863565,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q019",
+        "latency_s": 0.14031290006823838,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q069",
+        "latency_s": 0.11790080007631332,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.2,
+        "ndcg@k": 0.38685280723454163
+      },
+      {
+        "id": "q054",
+        "latency_s": 0.13926359999459237,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q091",
+        "latency_s": 0.1049681999720633,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q095",
+        "latency_s": 0.13081170001532882,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q042",
+        "latency_s": 0.12394269998185337,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q094",
+        "latency_s": 0.13995690003503114,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q117",
+        "latency_s": 0.1388617999618873,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q072",
+        "latency_s": 0.10468250000849366,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q098",
+        "latency_s": 0.1687311000423506,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q026",
+        "latency_s": 0.15664549998473376,
+        "recall@k": 1.0,
+        "precision@k": 0.3333333333333333,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q060",
+        "latency_s": 0.11837519996333867,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q086",
+        "latency_s": 0.13526840007398278,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q075",
+        "latency_s": 0.11362760001793504,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q059",
+        "latency_s": 0.12919020000845194,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q102",
+        "latency_s": 0.15067620004992932,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q018",
+        "latency_s": 0.1234616000438109,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q050",
+        "latency_s": 0.10869979998096824,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.03571428571428571,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q084",
+        "latency_s": 0.13110849994700402,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q093",
+        "latency_s": 0.10346590005792677,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q076",
+        "latency_s": 0.14161249995231628,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q065",
+        "latency_s": 0.12738479999825358,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q021",
+        "latency_s": 0.1811695999931544,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q097",
+        "latency_s": 0.17502219998277724,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q032",
+        "latency_s": 0.1769330999813974,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q118",
+        "latency_s": 0.12989640003070235,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q118",
+        "latency_s": 0.15337060007732362,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q012",
+        "latency_s": 0.13795719994232059,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q068",
+        "latency_s": 0.15477439993992448,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q116",
+        "latency_s": 0.12624110002070665,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8333333333333333
+      },
+      {
+        "id": "q089",
+        "latency_s": 0.13897470000665635,
+        "recall@k": 1.0,
+        "precision@k": 0.6,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 2.6924434439490135
+      }
+    ],
+    "agg": {
+      "mean_latency_ms": 144.43348035898194,
+      "p95_latency_ms": 190.89614994591102,
+      "recall@k": 0.4107142857142857,
+      "precision@k": 0.05529100529100529,
+      "hit_rate@k": 0.4107142857142857,
+      "mrr": 0.3024481147706141,
+      "ndcg@k": 0.3498623987532767
+    }
+  },
+  "baseline_warm": {
+    "rows": [
+      {
+        "id": "q079",
+        "latency_s": 0.1203378998907283,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q025",
+        "latency_s": 0.10647420003078878,
+        "recall@k": 1.0,
+        "precision@k": 0.5,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q037",
+        "latency_s": 0.1566984000382945,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q076",
+        "latency_s": 0.13126180006656796,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q040",
+        "latency_s": 0.11809210001956671,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q078",
+        "latency_s": 0.11499839997850358,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q045",
+        "latency_s": 0.1264081000117585,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q030",
+        "latency_s": 0.16621029993984848,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.5
+      },
+      {
+        "id": "q028",
+        "latency_s": 0.13463300000876188,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q022",
+        "latency_s": 0.11614120006561279,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q103",
+        "latency_s": 0.1390762000810355,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q067",
+        "latency_s": 0.18301400006748736,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q048",
+        "latency_s": 0.14715289999730885,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q112",
+        "latency_s": 0.12311859999317676,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q086",
+        "latency_s": 0.09923910000361502,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q014",
+        "latency_s": 0.15069049992598593,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q065",
+        "latency_s": 0.15240919997449964,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q082",
+        "latency_s": 0.1013208000222221,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q006",
+        "latency_s": 0.1364035999868065,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.16666666666666666,
+        "ndcg@k": 0.3562071871080222
+      },
+      {
+        "id": "q027",
+        "latency_s": 0.11594110005535185,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q001",
+        "latency_s": 0.13624499994330108,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q023",
+        "latency_s": 0.12363350007217377,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.9306765580733931
+      },
+      {
+        "id": "q032",
+        "latency_s": 0.16425759997218847,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q021",
+        "latency_s": 0.11877910001203418,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.2890648263178879
+      },
+      {
+        "id": "q114",
+        "latency_s": 0.12490109994541854,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q111",
+        "latency_s": 0.11071709997486323,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q036",
+        "latency_s": 0.127169500105083,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q031",
+        "latency_s": 0.1228513999376446,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q003",
+        "latency_s": 0.10539039992727339,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q108",
+        "latency_s": 0.10732079995796084,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q103",
+        "latency_s": 0.11036279995460063,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q043",
+        "latency_s": 0.09905850002542138,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q004",
+        "latency_s": 0.11797830008435994,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q016",
+        "latency_s": 0.12407480005640537,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q100",
+        "latency_s": 0.11348390008788556,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.16666666666666666,
+        "ndcg@k": 0.3562071871080222
+      },
+      {
+        "id": "q046",
+        "latency_s": 0.20036099990829825,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q008",
+        "latency_s": 0.13720740005373955,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q074",
+        "latency_s": 0.11575479991734028,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q105",
+        "latency_s": 0.12651349999941885,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q116",
+        "latency_s": 0.10458970000036061,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8333333333333333
+      },
+      {
+        "id": "q061",
+        "latency_s": 0.12705990008544177,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q030",
+        "latency_s": 0.13812699995469302,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.5
+      },
+      {
+        "id": "q101",
+        "latency_s": 0.11529330001212656,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q020",
+        "latency_s": 0.16871839994564652,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q011",
+        "latency_s": 0.13506000000052154,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q024",
+        "latency_s": 0.1617642999626696,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q010",
+        "latency_s": 0.10239219991490245,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q013",
+        "latency_s": 0.11008430004585534,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q039",
+        "latency_s": 0.12200520001351833,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q012",
+        "latency_s": 0.10929499997291714,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q053",
+        "latency_s": 0.11480640002992004,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q087",
+        "latency_s": 0.12138979998417199,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q115",
+        "latency_s": 0.14830609993077815,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q046",
+        "latency_s": 0.13748260005377233,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q058",
+        "latency_s": 0.12300190003588796,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q090",
+        "latency_s": 0.11192719999235123,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q080",
+        "latency_s": 0.10544579999987036,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.7890648263178879
+      },
+      {
+        "id": "q105",
+        "latency_s": 0.10170459991786629,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q017",
+        "latency_s": 0.13283999997656792,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q055",
+        "latency_s": 0.13847510004416108,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q087",
+        "latency_s": 0.10742200003005564,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q044",
+        "latency_s": 0.12726860004477203,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1,
+        "ndcg@k": 0.2890648263178879
+      },
+      {
+        "id": "q062",
+        "latency_s": 0.15033109998330474,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q001",
+        "latency_s": 0.14400490000844002,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q109",
+        "latency_s": 0.1211259999545291,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q085",
+        "latency_s": 0.11001279996708035,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q056",
+        "latency_s": 0.13727429998107255,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q038",
+        "latency_s": 0.10155679995659739,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q111",
+        "latency_s": 0.13995910005178303,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q005",
+        "latency_s": 0.17230079998262227,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q015",
+        "latency_s": 0.1304020999232307,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q102",
+        "latency_s": 0.12803579994942993,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q088",
+        "latency_s": 0.18116299994289875,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q002",
+        "latency_s": 0.12068809999618679,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q071",
+        "latency_s": 0.1376972000580281,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q033",
+        "latency_s": 0.10970580007415265,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q049",
+        "latency_s": 0.09923859999980778,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q090",
+        "latency_s": 0.1516083999304101,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q110",
+        "latency_s": 0.11810329998843372,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q049",
+        "latency_s": 0.13229280000086874,
+        "recall@k": 1.0,
+        "precision@k": 0.1111111111111111,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q013",
+        "latency_s": 0.1270378000335768,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q082",
+        "latency_s": 0.1152813999215141,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q077",
+        "latency_s": 0.17608559993095696,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q070",
+        "latency_s": 0.16730259999167174,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q108",
+        "latency_s": 0.11428129998967052,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q081",
+        "latency_s": 0.092539899982512,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q020",
+        "latency_s": 0.1681580999866128,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q117",
+        "latency_s": 0.11642479989677668,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q007",
+        "latency_s": 0.10661639994941652,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.08333333333333333,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q058",
+        "latency_s": 0.12478850001934916,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q112",
+        "latency_s": 0.16221969993785024,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q066",
+        "latency_s": 0.10849290003534406,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8010299956639813
+      },
+      {
+        "id": "q029",
+        "latency_s": 0.16754689998924732,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q029",
+        "latency_s": 0.17910599999595433,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q047",
+        "latency_s": 0.12353009998332709,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.5
+      },
+      {
+        "id": "q004",
+        "latency_s": 0.14214669994544238,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q099",
+        "latency_s": 0.11636489990632981,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q055",
+        "latency_s": 0.13959220005199313,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q054",
+        "latency_s": 0.13271609996445477,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q036",
+        "latency_s": 0.14203439990524203,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.25,
+        "ndcg@k": 0.43067655807339306
+      },
+      {
+        "id": "q107",
+        "latency_s": 0.1753717000829056,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0625,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q107",
+        "latency_s": 0.14432570000644773,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0625,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q026",
+        "latency_s": 0.09945560002233833,
+        "recall@k": 1.0,
+        "precision@k": 0.3333333333333333,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q096",
+        "latency_s": 0.12349359993822873,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q101",
+        "latency_s": 0.16764230001717806,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.14285714285714285,
+        "ndcg@k": 0.3333333333333333
+      },
+      {
+        "id": "q106",
+        "latency_s": 0.1316074999049306,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q034",
+        "latency_s": 0.1244901999598369,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q120",
+        "latency_s": 0.18062040000222623,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q018",
+        "latency_s": 0.16109890001825988,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q083",
+        "latency_s": 0.127178099937737,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q051",
+        "latency_s": 0.10596620000433177,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q064",
+        "latency_s": 0.1330098999897018,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q014",
+        "latency_s": 0.16815040004439652,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q120",
+        "latency_s": 0.14328489999752492,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q095",
+        "latency_s": 0.12674599990714341,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q092",
+        "latency_s": 0.18713420000858605,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q113",
+        "latency_s": 0.1860827999189496,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q073",
+        "latency_s": 0.11531230004038662,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q072",
+        "latency_s": 0.11284450010862201,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q028",
+        "latency_s": 0.15173609997145832,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q009",
+        "latency_s": 0.13913919997867197,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q035",
+        "latency_s": 0.1277777999639511,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q052",
+        "latency_s": 0.12165410001762211,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q041",
+        "latency_s": 0.135948000010103,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q104",
+        "latency_s": 0.1477053000126034,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q005",
+        "latency_s": 0.11907429993152618,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q106",
+        "latency_s": 0.11674940004013479,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.6309297535714575
+      },
+      {
+        "id": "q114",
+        "latency_s": 0.11467390006873757,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q015",
+        "latency_s": 0.10516570007894188,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q084",
+        "latency_s": 0.1458892000373453,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q057",
+        "latency_s": 0.09684130002278835,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q070",
+        "latency_s": 0.12199859996326268,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q092",
+        "latency_s": 0.15730590000748634,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q119",
+        "latency_s": 0.1088852999964729,
+        "recall@k": 0.5,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 0.6131471927654584
+      },
+      {
+        "id": "q078",
+        "latency_s": 0.13874049996957183,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q063",
+        "latency_s": 0.10633290000259876,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q044",
+        "latency_s": 0.10265150002669543,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.1,
+        "ndcg@k": 0.2890648263178879
+      },
+      {
+        "id": "q019",
+        "latency_s": 0.15410170005634427,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q069",
+        "latency_s": 0.14903570001479238,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q054",
+        "latency_s": 0.15093239990528673,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q091",
+        "latency_s": 0.14885009999852628,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q095",
+        "latency_s": 0.1363061999436468,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q042",
+        "latency_s": 0.12817309994716197,
+        "recall@k": 1.0,
+        "precision@k": 0.16666666666666666,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q094",
+        "latency_s": 0.13388550002127886,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q117",
+        "latency_s": 0.12676879996433854,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q072",
+        "latency_s": 0.12134219997096807,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q098",
+        "latency_s": 0.20614680007565767,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q026",
+        "latency_s": 0.09184870007447898,
+        "recall@k": 1.0,
+        "precision@k": 0.3333333333333333,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q060",
+        "latency_s": 0.10265400004573166,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q086",
+        "latency_s": 0.09948239999357611,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q075",
+        "latency_s": 0.12574729998596013,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q059",
+        "latency_s": 0.12937900004908442,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q102",
+        "latency_s": 0.13268309994600713,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.5
+      },
+      {
+        "id": "q018",
+        "latency_s": 0.13436400005593896,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q050",
+        "latency_s": 0.12425049999728799,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q084",
+        "latency_s": 0.11463510000612587,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q093",
+        "latency_s": 0.10248720005620271,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q076",
+        "latency_s": 0.11185730004217476,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q065",
+        "latency_s": 0.15102370001841336,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q021",
+        "latency_s": 0.1245844999793917,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.2890648263178879
+      },
+      {
+        "id": "q097",
+        "latency_s": 0.11948679992929101,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.2,
+        "ndcg@k": 0.38685280723454163
+      },
+      {
+        "id": "q032",
+        "latency_s": 0.18545210000593215,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 0.5,
+        "ndcg@k": 0.6309297535714575
+      },
+      {
+        "id": "q118",
+        "latency_s": 0.21444649994373322,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q118",
+        "latency_s": 0.17361200007144362,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q012",
+        "latency_s": 0.11796579998917878,
+        "recall@k": 0.0,
+        "precision@k": 0.0,
+        "hit_rate@k": 0.0,
+        "mrr": 0.0,
+        "ndcg@k": 0.0
+      },
+      {
+        "id": "q068",
+        "latency_s": 0.12488089990802109,
+        "recall@k": 1.0,
+        "precision@k": 0.1,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 1.0
+      },
+      {
+        "id": "q116",
+        "latency_s": 0.1406868000049144,
+        "recall@k": 1.0,
+        "precision@k": 0.2,
+        "hit_rate@k": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@k": 0.8333333333333333
+      },
+      {
+        "id": "q089",
+        "latency_s": 0.10066269990056753,
+        "recall@k": 1.0,
+        "precision@k": 0.6,
+        "hit_rate@k": 1.0,
+        "mrr": 1.0,
+        "ndcg@k": 2.6924434439490135
+      }
+    ],
+    "agg": {
+      "mean_latency_ms": 131.83169999475857,
+      "p95_latency_ms": 180.0903600000311,
+      "recall@k": 0.9494047619047619,
+      "precision@k": 0.11289682539682541,
+      "hit_rate@k": 0.9523809523809523,
+      "mrr": 0.7852649830328402,
+      "ndcg@k": 0.8734535980548271
+    }
+  },
+  "summary": {
+    "baseline_cold": {
+      "mean_latency_ms": 151.56560750619974,
+      "p95_latency_ms": 172.3581349942833,
+      "recall@k": 0.9541666666666667,
+      "precision@k": 0.11435185185185186,
+      "hit_rate@k": 0.9583333333333334,
+      "mrr": 0.7915226093351093,
+      "ndcg@k": 0.8796085873363221
+    },
+    "hybrid_cold_first_pass": {
+      "mean_latency_ms": 143.64763833291363,
+      "p95_latency_ms": 198.2520999852568,
+      "recall@k": 0.4,
+      "precision@k": 0.0549537037037037,
+      "hit_rate@k": 0.4,
+      "mrr": 0.293224403913403,
+      "ndcg@k": 0.34339468027204334
+    },
+    "hybrid_cold_first_pass_cache_stats": {
+      "hits": 0,
+      "misses": 120,
+      "hit_ratio": 0.0,
+      "size": 120
+    },
+    "hybrid_warm": {
+      "mean_latency_ms": 144.43348035898194,
+      "p95_latency_ms": 190.89614994591102,
+      "recall@k": 0.4107142857142857,
+      "precision@k": 0.05529100529100529,
+      "hit_rate@k": 0.4107142857142857,
+      "mrr": 0.3024481147706141,
+      "ndcg@k": 0.3498623987532767
+    },
+    "hybrid_warm_cache_stats": {
+      "hits": 168,
+      "misses": 120,
+      "hit_ratio": 0.5833333333333334,
+      "size": 120
+    },
+    "hybrid_warm_article_cache_stats": {
+      "hot_hits": 84,
+      "hot_misses": 36,
+      "hot_hit_ratio": 0.7,
+      "hot_index_size": 200,
+      "top_10_articles": [
+        [
+          [
+            "law_articles_grouped",
+            "17"
+          ],
+          24
+        ],
+        [
+          [
+            "law_articles_grouped",
+            "1"
+          ],
+          11
+        ],
+        [
+          [
+            "قانون الأسلحة",
+            "المادة رقم (٣٧)"
+          ],
+          9
+        ],
+        [
+          [
+            "قانون مكافحة جرائم تقنية المعلومات",
+            "المادة 1"
+          ],
+          8
+        ],
+        [
+          [
+            "law_articles_grouped",
+            "119"
+          ],
+          7
+        ],
+        [
+          [
+            "law_articles_grouped",
+            "98"
+          ],
+          7
+        ],
+        [
+          [
+            "law_articles_grouped",
+            "571"
+          ],
+          7
+        ],
+        [
+          [
+            "law_articles_grouped",
+            "234"
+          ],
+          7
+        ],
+        [
+          [
+            "قانون مكافحة غسل الاموال",
+            "المادة 5"
+          ],
+          7
+        ],
+        [
+          [
+            "قانون مكافحة جرائم تقنية المعلومات",
+            "المادة 2"
+          ],
+          7
+        ]
+      ]
+    },
+    "baseline_warm": {
+      "mean_latency_ms": 131.83169999475857,
+      "p95_latency_ms": 180.0903600000311,
+      "recall@k": 0.9494047619047619,
+      "precision@k": 0.11289682539682541,
+      "hit_rate@k": 0.9523809523809523,
+      "mrr": 0.7852649830328402,
+      "ndcg@k": 0.8734535980548271
+    }
+  }
+}
