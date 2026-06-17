@@ -9,11 +9,20 @@ from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 import streamlit as st
 from scipy.spatial.distance import cdist
 from verification import verify_answer
+from cache import QueryCache, ArticleCache, CAGLayer
+import time
+from sentence_transformers import CrossEncoder
 # =========================
 # Paths
 # =========================
+
 VECTOR_DB_PATH = Path(r"D:\Graduation Project\src\chat_1\backend\Data\vector_db\faiss_index_muffakir.bin")
 METADATA_PATH  = Path(r"D:\Graduation Project\src\chat_1\backend\Data\vector_db\metadata_muffakir.pkl")
+# Instantiate once per process (module-level singletons, mirrors how
+# index/metadata are loaded once via @st.cache_resource)
+_query_cache = QueryCache(max_size=500, sim_threshold=0.93)
+_article_cache = ArticleCache(max_hot_articles=200, promote_every=50)
+_cag = CAGLayer(_query_cache, _article_cache)
 
 # =========================
 # Load FAISS + Metadata
@@ -75,7 +84,7 @@ def infer_intent(question: str) -> str:
 # =========================
 # Retrieval with Multi-Similarity & Reranking
 # =========================
-def retrieve_candidates(query, index, metadata, emb_model, top_n=30, similarity_type="cosine"):
+def retrieve_candidates(query, index, metadata, emb_model, top_n=10, similarity_type="cosine"):
     q_vec = embed_text(query, emb_model).reshape(1, -1).astype(np.float32)
 
     # 🔹 استخدم FAISS مباشرة لكل المقاييس الممكنة
@@ -100,7 +109,6 @@ def retrieve_candidates(query, index, metadata, emb_model, top_n=30, similarity_
     # 🔹 ريرانكينج بسيط
     results.sort(key=lambda x: x["_score"], reverse=(similarity_type=="cosine"))
     return results[:top_n]
-
 # =========================
 # Filter by Intent
 # =========================

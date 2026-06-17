@@ -67,7 +67,8 @@ for item in data:
         "article_number": item.get("article_number"),
         "text_role": item.get("text_role"),
         "topic": item.get("topic"),
-        "source_file": item.get("source_file")
+        "source_file": item.get("source_file"),
+        "embedding": embedding.astype(np.float32)
     })
 
 # =========================
