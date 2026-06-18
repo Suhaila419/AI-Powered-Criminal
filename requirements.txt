@@ -1,0 +1,16 @@
+# Embeddings
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+
+# Vector store
+chromadb>=0.4.0
+faiss-cpu>=1.8.0
+
+# PDF processing
+pypdf2>=3.0.0
+pdfplumber>=0.10.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+numpy>=1.24.0,<2.0.0
